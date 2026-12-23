@@ -42,7 +42,7 @@ Los endpoints configurados en las aplicaciones son:
 - Base: `https://github.com/pukeywormz/quicklol-updates/releases/latest/download/latest-base.json`
 - Full: `https://github.com/pukeywormz/quicklol-updates/releases/latest/download/latest-full.json`
 
-Ambos manifiestos deben permanecer adjuntos a la última release estable. No publicar una release estable hasta que los dos canales tengan paquetes válidos y manifiestos firmados correctamente.
+Ambos manifiestos deben permanecer adjuntos a la última release estable. Las firmas autentican los paquetes de actualización; el manifiesto contiene la firma correspondiente a cada paquete. No publicar una release estable hasta que ambos canales tengan paquetes y firmas válidos.
 
 ## Configuración de tauri-action
 
