@@ -32,6 +32,8 @@ La clave pública se incorpora a la configuración de QuickLol y puede ser públ
 
 ## Publicación
 
+Consulta [PUBLISHING.md](PUBLISHING.md) para configurar el token de alcance mínimo, los secretos de firma y el proceso de publicación desde el repositorio privado.
+
 La compilación debe ejecutarse desde el repositorio privado de código. El workflow de publicación podrá crear/actualizar releases en este repositorio usando un token de alcance mínimo con permiso de escritura únicamente sobre este repositorio.
 
 La publicación no está lista hasta que:
