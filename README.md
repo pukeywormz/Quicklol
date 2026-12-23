@@ -1,9 +1,7 @@
 # QuickLol
 
-QuickLol is a desktop companion for **League of Legends**, built to bring useful tools and personalization together in one place.
+QuickLol is an all-in-one desktop companion for **League of Legends**. It brings together a streamlined launcher, account management, lobby tools, champion-focused features, and optional game customization in one place.
 
-It helps players make the most of their League experience with a streamlined launcher, account management, optional game customization, lobby information, and champion-focused tools — all through a single, easy-to-use app.
+Built to make your League sessions easier to manage and more personal.
 
 **Make your League experience yours.**
-
-[Visit QuickLol](https://github.com/pukeywormz)
